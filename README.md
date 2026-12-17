@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Tarik Aziz 👋
 
-<!--
-**tarik-aziz-data/tarik-aziz-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Operations & Supply Chain
 
-Here are some ideas to get you started:
+I turn messy operational data into clean reports and dashboards that help businesses track inventory, sales and performance.
+MBA in Operations & Supply Chain Management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools
+
+- **Excel** — Power Query, Pivot Tables, Dashboards
+- **SQL** — PostgreSQL
+- **Power BI** — DAX, Interactive Dashboards
+- **Git & GitHub**
+
+## 📊 Featured Projects
+
+*Projects are being added — check back soon.*
+
+## 🤝 Connect
+
+[LinkedIn](https://www.linkedin.com/in/tarik-aziz-data-analyst/)
