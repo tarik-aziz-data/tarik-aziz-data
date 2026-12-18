@@ -14,7 +14,9 @@ MBA in Operations & Supply Chain Management.
 
 ## 📊 Featured Projects
 
-*Projects are being added — check back soon.*
+| Project | What it shows | Tools |
+|---|---|---|
+| [Bangladesh Sales Dashboard](https://github.com/tarik-aziz-data/bangladesh-sales-dashboard-powerbi) | YoY sales, profit & return analysis across Bangladesh — found a region with 4× the national return rate | Power BI, DAX |
 
 ## 🤝 Connect
 
